@@ -1,0 +1,12 @@
+# Core Renderer (Stage 2)
+numpy>=1.24.0
+pillow>=10.0.0
+
+# Optional: Local Whisper transcript check (--whisper)
+# faster-whisper>=1.0.0
+
+# Optional: YouTube Auto Uploader (uploader/upload_youtube.py)
+# tqdm>=4.66.0
+# google-api-python-client>=2.100.0
+# google-auth>=2.23.0
+# google-auth-oauthlib>=1.1.0

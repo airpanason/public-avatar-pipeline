@@ -1,0 +1,19 @@
+{
+  "enabled": false,
+  "project_name": "my_new_project",
+  "watch_dir": ".",
+  "extensions": [".mp4", ".mov", ".mkv", ".webm"],
+  "recursive": false,
+  "privacy_status": "unlisted",
+  "category_id": "22",
+  "default_tags": ["テンプレート", "自動アップロード"],
+  "made_for_kids": false,
+  "title_template": "{stem}",
+  "description_template": "{stem}\n\nProject: {project}\nDate: {date}",
+  "after_upload": "move",
+  "uploaded_dir": "uploaded",
+  "failed_dir": "failed",
+  "client_secret": "../client_secret.json",
+  "token_file": "../token.json",
+  "playlist_id": null
+}

@@ -1,0 +1,32 @@
+# Python / OS
+__pycache__/
+*.py[cod]
+*.log
+*.jsonl
+.watcher.lock
+
+# Secrets & Credentials
+.env
+.env.*
+client_secret*.json
+token*.json
+*.pem
+*.key
+
+# Local User Config & Generated Media
+renderer/local_speakers.json
+renderer/assets/*
+renderer/assets_*/
+renderer/bgm/*.mp3
+renderer/bgm/*.wav
+!renderer/assets/.gitkeep
+!renderer/bgm/.gitkeep
+work/
+work_out/
+uploaded/
+failed/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3

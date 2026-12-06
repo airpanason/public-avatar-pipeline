@@ -1,0 +1,17 @@
+{
+  "override_job_style_id": true,
+  "speakers": {
+    "char1": {
+      "name": "栞",
+      "style_id": 1431611904,
+      "speed_scale": 1.03,
+      "intonation_scale": 1.0
+    },
+    "char2": {
+      "name": "陽菜",
+      "style_id": 345585728,
+      "speed_scale": 1.08,
+      "intonation_scale": 1.1
+    }
+  }
+}

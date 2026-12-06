@@ -1,0 +1,45 @@
+{
+  "title": "サンプル解説動画：AI×ローカル動画生成パイプライン",
+  "aspect_ratio": "16:9",
+  "avatar_mode": "auto",
+  "bgm": {
+    "paths": ["bgm/sample_bgm.mp3"],
+    "target_db": -14.0,
+    "volume": 0.09,
+    "crossfade": 2.5
+  },
+  "slides": [
+    {
+      "slide_id": "slide_01",
+      "image_path": "slides/slide_01.png",
+      "chapter_title": "イントロダクション",
+      "lines": [
+        {
+          "speaker": "char1",
+          "text": "こんにちは。今回はAIとローカル環境を組み合わせた動画生成パイプラインを紹介します。",
+          "subtitle": "AIとローカル環境を組み合わせた動画生成パイプラインを紹介します。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "char2",
+          "text": "クラウドとローカルで役割を分けるのがポイントなんだよね！",
+          "subtitle": "クラウドとローカルで役割を分けるのがポイントなんだよね！",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "slide_id": "slide_02",
+      "image_path": "slides/slide_02.png",
+      "chapter_title": "QAゲートの仕組み",
+      "lines": [
+        {
+          "speaker": "char1",
+          "text": "文字表記の自動検査や15秒ごとの音量チェックを組み込んで、失敗を防いでいます。",
+          "subtitle": "文字表記の自動検査や15秒ごとの音量チェックを組み込んでいます。",
+          "expression": "neutral"
+        }
+      ]
+    }
+  ]
+}
